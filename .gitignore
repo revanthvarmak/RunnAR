@@ -1,0 +1,63 @@
+# ─── OS / editor ──────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+*.swp
+.vscode/
+
+# ─── Secrets / agent local config ────────────────────────
+# These contain Bearer tokens, API keys, and local permission grants.
+.mcp.json
+.claude/settings.local.json
+.claude/plans/
+.claude/projects/
+.claude/scheduled_tasks.lock
+.gemini/
+.codex/
+.agents/
+.gstack/
+
+# ─── Internal Claude / agent state (not source) ──────────
+.context/
+memory/
+agents/
+tasks/
+tools/
+docs/superpowers/
+docs/plans/
+CONTEXT_HANDOFF.md
+milestones/*-report.md
+
+# ─── Vendored third-party reference (large, not original) ─
+spectacles-docs/
+mixamo/
+UploadToMixamo/
+UploadToMixamo.zip
+
+# ─── Other projects (not RunnAR) ─────────────────────────
+experiments/
+
+# ─── Large binary assets (host elsewhere, link from README) ─
+Audio/
+assets/audio/*.wav
+
+# ─── Lens Studio build artifacts ─────────────────────────
+Cache/
+Builds/
+*.lsproj.bak
+
+# ─── Node / npm ──────────────────────────────────────────
+node_modules/
+package-lock.json
+
+# ─── Dev reference images + random downloads ─────────────
+hud_reference.png
+menu_reference.png
+race-reference.png
+race-results.png
+Screenshot*
+*.dmg
+
+# ─── Temp / scratch ──────────────────────────────────────
+temp_audio.mp3
+test_codex_write.txt
+*.tmp
